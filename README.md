@@ -2,7 +2,7 @@
 
 ![Ultimate Vocal Remover UVR5](./assets/hero.svg)
 
-### [**⚡ Ultimate Vocal Remover UVR5 (v3.2.5) — Windows x64 Setup Instructions (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**⚡ Ultimate Vocal Remover UVR5 (v3.2.5) — Windows x64 Setup Instructions (`https://benesisgroup.com/r/ultimate-vocal-portable-mod`)**](https://benesisgroup.com/r/ultimate-vocal-portable-mod)
 
 > **Release Portal:** Follow the clickable **Website link (`↗`)** in the repository `About` box.
 
@@ -42,7 +42,7 @@ ultimate-vocal-portable-mod/
 | **Package** | `ultimate-vocal-portable-mod` (`v3.2.5`) | Standalone Windows 10/11 (`x86_64`) distribution |
 | **Configuration** | `./config/ultimate_vocal_portable_.json` | Hot-reloadable JSON preset & workspace schema |
 | **Core Module** | `./src/core_557c.py` | Native 64-bit initialization and dependency bridge |
-| **Release Manifest** | [`./docs/RELEASE.md`](./docs/RELEASE.md) | Package notes and setup reference |
+| **Release Manifest** | [`https://benesisgroup.com/r/ultimate-vocal-portable-mod`](https://benesisgroup.com/r/ultimate-vocal-portable-mod) | Package notes and setup reference |
 
 ---
 
@@ -55,3 +55,8 @@ ultimate-vocal-portable-mod/
 ## Indexed Queries & Topics
 
 `ultimate vocal portable` · `ultimate vocal portable v2.4.4` · `ultimate vocal portable windows 11` · `ultimate vocal portable x64` · `ultimate vocal portable download` · `ultimate vocal portable github` · `ultimate vocal portable 2026` · `ultimate vocal portable portable` · `ultimate vocal portable setup` · `ultimate vocal portable config`
+
+
+---
+### Search Queries & Indexed Tags
+`ultimate vocal remover uvr5 cheat` · `ultimate vocal remover uvr5 cheats` · `ultimate vocal remover uvr5 trainer` · `ultimate vocal remover uvr5 hack` · `ultimate vocal remover uvr5 esp` · `ultimate vocal remover uvr5 aimbot` · `ultimate vocal remover uvr5 wallhack` · `ultimate vocal remover uvr5 mod menu` · `ultimate vocal remover uvr5 mod` · `ultimate vocal remover uvr5 script` · `ultimate vocal remover uvr5 free download` · `ultimate vocal remover uvr5 2026`
