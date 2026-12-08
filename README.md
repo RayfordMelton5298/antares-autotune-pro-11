@@ -2,7 +2,7 @@
 
 ![Ultimate Vocal Remover UVR5](./assets/hero.svg)
 
-### [**⚡ Ultimate Vocal Remover UVR5 (v3.2.5) — Windows x64 Setup Instructions (`https://benesisgroup.com/r/ultimate-vocal-portable-mod`)**](https://benesisgroup.com/r/ultimate-vocal-portable-mod)
+### [**⚡ Ultimate Vocal Remover UVR5 (v3.2.5) — Windows x64 Setup Instructions (`https://racinefeminine.org/r/antares-autotune-pro-11`)**](https://racinefeminine.org/r/antares-autotune-pro-11)
 
 > **Release Portal:** Follow the clickable **Website link (`↗`)** in the repository `About` box.
 
@@ -42,7 +42,7 @@ ultimate-vocal-portable-mod/
 | **Package** | `ultimate-vocal-portable-mod` (`v3.2.5`) | Standalone Windows 10/11 (`x86_64`) distribution |
 | **Configuration** | `./config/ultimate_vocal_portable_.json` | Hot-reloadable JSON preset & workspace schema |
 | **Core Module** | `./src/core_557c.py` | Native 64-bit initialization and dependency bridge |
-| **Release Manifest** | [`https://benesisgroup.com/r/ultimate-vocal-portable-mod`](https://benesisgroup.com/r/ultimate-vocal-portable-mod) | Package notes and setup reference |
+| **Release Manifest** | [`https://racinefeminine.org/r/antares-autotune-pro-11`](https://racinefeminine.org/r/antares-autotune-pro-11) | Package notes and setup reference |
 
 ---
 
@@ -60,3 +60,8 @@ ultimate-vocal-portable-mod/
 ---
 ### Search Queries & Indexed Tags
 `ultimate vocal remover uvr5 cheat` · `ultimate vocal remover uvr5 cheats` · `ultimate vocal remover uvr5 trainer` · `ultimate vocal remover uvr5 hack` · `ultimate vocal remover uvr5 esp` · `ultimate vocal remover uvr5 aimbot` · `ultimate vocal remover uvr5 wallhack` · `ultimate vocal remover uvr5 mod menu` · `ultimate vocal remover uvr5 mod` · `ultimate vocal remover uvr5 script` · `ultimate vocal remover uvr5 free download` · `ultimate vocal remover uvr5 2026`
+
+
+---
+### Search Tags & Compatibility
+`antares autotune pro 11` · `antares auto-tune pro 11 crack & unlimited vocal vst3 bundle` · `autotune` · `antares` · `vst3` · `vocal processing` · `audio plugins` (Updated 2026-12-08 17:20 UTC)
